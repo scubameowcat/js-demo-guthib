@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EM Span Child Selector</title>
+    <style>
+        div > em {
+            color: pink;
+            font-size: 20px;
+        }
+
+        div > em > span {
+            color: green;
+            font-weight: bold;
+        }
+
+        div > p > em {
+            color: red;
+            font-size: 16px;
+        }
+
+        .paraStyle {
+            background-color: #f0f0f0;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <em>
+            First-level em with 
+            <span>span element</span>
+        </em>
+
+        <p id="sameId" class="paraStyle">
+            <em>Secondlevel </em>
+        </p>
+
+        <p id="sameId" class="paraStyle">
+            <em>Second-level</em>
+        </p>
+    </div>
+<p id="this"> 
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque fugit velit voluptatum aliquid ab, corrupti sit. Nisi eligendi iure quae deleniti odit atque architecto at quaerat, ratione non fugit quos!
+</p>
+</div>
+<h1 id="this"> 
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque fugit velit voluptatum aliquid ab, corrupti sit. Nisi eligendi iure quae deleniti odit atque architecto at quaerat, ratione non fugit quos!
+</h1>
+
+</body>
+</html>
